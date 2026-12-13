@@ -1,6 +1,6 @@
 # Лабораторна робота 11: Історія технологій (зв'язок / інтернет)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/lab11-tech-history-v19/blob/main/lab11_variant19.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DenOriginal/cloud-lab-naidiuk/blob/main/lab11_variant19.ipynb)
 
 **Виконав:** Найдюк Денис, група ПІ-25-01, Варіант 19.
 
